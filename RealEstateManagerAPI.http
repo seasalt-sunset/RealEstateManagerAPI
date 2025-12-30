@@ -1,0 +1,6 @@
+@RealEstateManagerAPI_HostAddress = http://localhost:5195
+
+GET {{RealEstateManagerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
